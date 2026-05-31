@@ -1,0 +1,144 @@
+export interface Product {
+  id: string;
+  name: string;
+  category: 'Puffs' | 'Pastries' | 'Cakes';
+  price: number;
+  minOrder: number;
+  defaultQty: number;
+  image: string;
+  prepTime?: string;
+}
+
+export const PRODUCTS: Product[] = [
+  // Puffs
+  {
+    id: 'egg-puff',
+    name: 'Egg Puff',
+    category: 'Puffs',
+    price: 20,
+    minOrder: 10,
+    defaultQty: 10,
+    image: 'https://images.unsplash.com/photo-1544982503-9f984c14501a?q=80&w=600',
+  },
+  {
+    id: 'veg-puff',
+    name: 'Veg Puff',
+    category: 'Puffs',
+    price: 20,
+    minOrder: 10,
+    defaultQty: 10,
+    image: 'https://images.unsplash.com/photo-1544982503-9f984c14501a?q=80&w=600',
+  },
+  {
+    id: 'chicken-puff',
+    name: 'Chicken Puff',
+    category: 'Puffs',
+    price: 25,
+    minOrder: 10,
+    defaultQty: 10,
+    image: 'https://images.unsplash.com/photo-1544982503-9f984c14501a?q=80&w=600',
+  },
+
+  // Pastries
+  {
+    id: 'pineapple-pastry',
+    name: 'Pineapple Pastry',
+    category: 'Pastries',
+    price: 30,
+    minOrder: 5,
+    defaultQty: 5,
+    image: 'https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=600',
+  },
+  {
+    id: 'butterscotch-pastry',
+    name: 'Butterscotch Pastry',
+    category: 'Pastries',
+    price: 30,
+    minOrder: 5,
+    defaultQty: 5,
+    image: 'https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=600',
+  },
+  {
+    id: 'chocolate-pastry',
+    name: 'Chocolate Pastry',
+    category: 'Pastries',
+    price: 30,
+    minOrder: 5,
+    defaultQty: 5,
+    image: 'https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=600',
+  },
+
+  // Cakes (1/2 KG)
+  {
+    id: 'half-kg-pineapple',
+    name: '1/2 KG Pineapple Cake',
+    category: 'Cakes',
+    price: 200,
+    minOrder: 1,
+    defaultQty: 1,
+    image: 'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=600',
+    prepTime: '30 mins',
+  },
+  {
+    id: 'half-kg-butterscotch',
+    name: '1/2 KG Butterscotch Cake',
+    category: 'Cakes',
+    price: 250,
+    minOrder: 1,
+    defaultQty: 1,
+    image: 'https://images.unsplash.com/photo-1535141192574-5d4897c13636?q=80&w=600',
+    prepTime: '30 mins',
+  },
+  {
+    id: 'half-kg-chocolate',
+    name: '1/2 KG Chocolate Cake',
+    category: 'Cakes',
+    price: 250,
+    minOrder: 1,
+    defaultQty: 1,
+    image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600',
+    prepTime: '30 mins',
+  },
+  {
+    id: 'half-kg-dryfruit',
+    name: '1/2 KG Dryfruit Cake',
+    category: 'Cakes',
+    price: 300,
+    minOrder: 1,
+    defaultQty: 1,
+    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=600',
+    prepTime: '30 mins',
+  },
+
+  // Cakes (1 KG)
+  {
+    id: 'one-kg-pineapple',
+    name: '1 KG Pineapple Cake',
+    category: 'Cakes',
+    price: 400,
+    minOrder: 1,
+    defaultQty: 1,
+    image: 'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=600',
+    prepTime: '1 hr 30 mins',
+  },
+  {
+    id: 'one-kg-butterscotch',
+    name: '1 KG Butterscotch Cake',
+    category: 'Cakes',
+    price: 450,
+    minOrder: 1,
+    defaultQty: 1,
+    image: 'https://images.unsplash.com/photo-1535141192574-5d4897c13636?q=80&w=600',
+    prepTime: '1 hr 30 mins',
+  },
+  {
+    id: 'one-kg-chocolate',
+    name: '1 KG Chocolate Cake',
+    category: 'Cakes',
+    price: 450,
+    minOrder: 1,
+    defaultQty: 1,
+    image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600',
+    prepTime: '1 hr 30 mins',
+  },
+];
