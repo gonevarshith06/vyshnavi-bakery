@@ -24,6 +24,7 @@ export const CartDrawer: React.FC = () => {
     formData,
     updateFormData,
     getWhatsAppUrl,
+    clearCart,
   } = useCart();
 
   const hasCakes = cartItems.some((item) => item.product.category === 'Cakes');
@@ -39,6 +40,10 @@ export const CartDrawer: React.FC = () => {
     // Open WhatsApp URL in a new tab
     const url = getWhatsAppUrl();
     window.open(url, '_blank');
+
+    // Clear the cart and close drawer
+    clearCart();
+    setIsCartOpen(false);
   };
 
   return (
@@ -309,7 +314,7 @@ export const CartDrawer: React.FC = () => {
                 className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-6 rounded-xl shadow-md transition-all duration-200 flex items-center justify-center gap-2 text-base disabled:opacity-50"
               >
                 <Send className="h-5 w-5" />
-                <span>Order on WhatsApp (₹{cartTotal})</span>
+                <span>Order Now</span>
               </Button>
               <p className="text-[10px] text-center text-muted-foreground mt-2.5">
                 This will compile your items and details and open WhatsApp to send your order.

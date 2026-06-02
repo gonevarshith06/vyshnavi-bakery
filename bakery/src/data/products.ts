@@ -18,7 +18,7 @@ export const PRODUCTS: Product[] = [
     price: 20,
     minOrder: 10,
     defaultQty: 10,
-    image: 'https://images.unsplash.com/photo-1544982503-9f984c14501a?q=80&w=600',
+    image: '/images/egg-puff.jpg',
   },
   {
     id: 'veg-puff',
@@ -27,7 +27,7 @@ export const PRODUCTS: Product[] = [
     price: 20,
     minOrder: 10,
     defaultQty: 10,
-    image: 'https://images.unsplash.com/photo-1544982503-9f984c14501a?q=80&w=600',
+    image: '/images/veg-puff.jpg',
   },
   {
     id: 'chicken-puff',
@@ -36,7 +36,7 @@ export const PRODUCTS: Product[] = [
     price: 25,
     minOrder: 10,
     defaultQty: 10,
-    image: 'https://images.unsplash.com/photo-1544982503-9f984c14501a?q=80&w=600',
+    image: '/images/chicken-puff.jpg',
   },
 
   // Pastries
@@ -47,7 +47,7 @@ export const PRODUCTS: Product[] = [
     price: 30,
     minOrder: 5,
     defaultQty: 5,
-    image: 'https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=600',
+    image: '/images/pineapple-pastry.jpg',
   },
   {
     id: 'butterscotch-pastry',
@@ -56,7 +56,7 @@ export const PRODUCTS: Product[] = [
     price: 30,
     minOrder: 5,
     defaultQty: 5,
-    image: 'https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=600',
+    image: '/images/butterscotch-pastry.jpg',
   },
   {
     id: 'chocolate-pastry',
@@ -65,7 +65,7 @@ export const PRODUCTS: Product[] = [
     price: 30,
     minOrder: 5,
     defaultQty: 5,
-    image: 'https://images.unsplash.com/photo-1588195538326-c5b1e9f80a1b?q=80&w=600',
+    image: '/images/chocolate-pastry.jpg',
   },
 
   // Cakes (1/2 KG)
@@ -76,7 +76,7 @@ export const PRODUCTS: Product[] = [
     price: 200,
     minOrder: 1,
     defaultQty: 1,
-    image: 'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=600',
+    image: '/images/pineapple-cake.jpg',
     prepTime: '30 mins',
   },
   {
@@ -86,7 +86,7 @@ export const PRODUCTS: Product[] = [
     price: 250,
     minOrder: 1,
     defaultQty: 1,
-    image: 'https://images.unsplash.com/photo-1535141192574-5d4897c13636?q=80&w=600',
+    image: '/images/butterscotch-cake.jpg',
     prepTime: '30 mins',
   },
   {
@@ -106,7 +106,7 @@ export const PRODUCTS: Product[] = [
     price: 300,
     minOrder: 1,
     defaultQty: 1,
-    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=600',
+    image: '/images/dryfruit-cake.jpg',
     prepTime: '30 mins',
   },
 
@@ -118,7 +118,7 @@ export const PRODUCTS: Product[] = [
     price: 400,
     minOrder: 1,
     defaultQty: 1,
-    image: 'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=600',
+    image: '/images/pineapple-cake.jpg',
     prepTime: '1 hr 30 mins',
   },
   {
@@ -128,7 +128,7 @@ export const PRODUCTS: Product[] = [
     price: 450,
     minOrder: 1,
     defaultQty: 1,
-    image: 'https://images.unsplash.com/photo-1535141192574-5d4897c13636?q=80&w=600',
+    image: '/images/butterscotch-cake.jpg',
     prepTime: '1 hr 30 mins',
   },
   {
@@ -139,6 +139,36 @@ export const PRODUCTS: Product[] = [
     minOrder: 1,
     defaultQty: 1,
     image: 'https://images.unsplash.com/photo-1578985545062-69928b1d9587?q=80&w=600',
+    prepTime: '1 hr 30 mins',
+  },
+  {
+    id: 'one-kg-vanilla',
+    name: '1 KG Vanilla Cake',
+    category: 'Cakes',
+    price: 400,
+    minOrder: 1,
+    defaultQty: 1,
+    image: '/images/vanilla-cake.jpg',
+    prepTime: '1 hr 30 mins',
+  },
+  {
+    id: 'one-kg-dryfruit',
+    name: '1 KG Dryfruit Cake',
+    category: 'Cakes',
+    price: 650,
+    minOrder: 1,
+    defaultQty: 1,
+    image: '/images/dryfruit-cake.jpg',
+    prepTime: '1 hr 30 mins',
+  },
+  {
+    id: 'one-kg-red-velvet',
+    name: '1 KG Red Velvet Cake',
+    category: 'Cakes',
+    price: 700,
+    minOrder: 1,
+    defaultQty: 1,
+    image: '/images/red-velvet-cake.jpg',
     prepTime: '1 hr 30 mins',
   },
 ];
